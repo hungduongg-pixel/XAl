@@ -1,0 +1,16 @@
+flask
+flask_login
+flask_paginate
+sqlalchemy
+flask_sqlalchemy
+flask_session
+plot_likert
+scikit-learn
+seaborn
+statsmodels
+Werkzeug
+pyarrow
+psycopg2
+Flask-Mail
+gunicorn
+
